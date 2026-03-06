@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Saveur Authentique</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="blog.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <!-- Logo -->
+            <div class="logo">
+                <a href="index.html">
+                    <h1><i class="fas fa-leaf"></i> Saveur Authentique</h1>
+                </a>
+            </div>
+
+            <!-- Menu principal -->
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link active"><i class="fas fa-home"></i> Accueil</a></li>
+                <li><a href="boutique.html" class="nav-link"><i class="fas fa-store"></i> Boutique</a></li>
+                <li><a href="#abonnement" class="nav-link"><i class="fas fa-box"></i> Abonnement</a></li>
+                <li><a href="#livraison" class="nav-link"><i class="fas fa-shipping-fast"></i> Livraison</a></li>
+                <li><a href="blog.html" class="nav-link"><i class="fas fa-book"></i> Blog</a></li>
+                <li><a href="#contact" class="nav-link"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+
+            <!-- Actions utilisateur -->
+            <div class="nav-actions">
+                <button class="search-btn" id="searchBtn">
+                    <i class="fas fa-search"></i>
+                </button>
+                <a href="#" class="cart-icon" id="cartIcon">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </a>
+                <a href="commande.html" class="btn-commander">
+                    <i class="fas fa-shopping-cart"></i> Commander
+                </a>
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+    <!-- ================= HEADER BLOG ================= -->
+    <section class="blog-header">
+        <div class="container">
+            <h1 class="page-title">Le Blog Saveur Authentique</h1>
+            <p class="page-subtitle">Astuces, recettes et découvertes gourmandes</p>
+        </div>
+    </section>
+
+    <!-- ================= CONTENU BLOG ================= -->
+    <section class="blog-content">
+        <div class="container">
+            <div class="blog-layout">
+                <!-- Articles principaux -->
+                <div class="blog-main">
+                    <!-- Article vedette -->
+                    <article class="featured-article">
+                        <div class="article-image">
+                            <img src="article-featured.jpg" alt="Art de la dégustation">
+                            <div class="article-category">Dégustation</div>
+                        </div>
+                        <div class="article-content">
+                            <span class="article-date"><i class="far fa-calendar"></i> 15 Avril 2024</span>
+                            <h2 class="article-title">L'Art de la Dégustation : Apprendre à Savourer</h2>
+                            <p class="article-excerpt">Découvrez comment développer votre palais et apprécier pleinement
+                                les nuances des produits d'exception. Techniques et exercices pour affiner votre sens du
+                                goût.</p>
+                            <a href="article.html" class="btn-read">Lire l'article</a>
+                        </div>
+                    </article>
+
+                    <!-- Liste des articles -->
+                    <div class="articles-grid">
+                        <!-- Article 1 -->
+                        <article class="article-card">
+                            <div class="article-image">
+                                <img src="article-1.jpg" alt="Conservation fromages">
+                                <div class="article-category">Astuces</div>
+                            </div>
+                            <div class="article-content">
+                                <span class="article-date"><i class="far fa-calendar"></i> 10 Avril 2024</span>
+                                <h3 class="article-title">Comment Bien Conserver Ses Fromages</h3>
+                                <p class="article-excerpt">Guide complet pour préserver la texture et les arômes de vos
+                                    fromages artisanaux.</p>
+                                <div class="article-meta">
+                                    <span><i class="far fa-clock"></i> 5 min de lecture</span>
+                                    <a href="article-conservation.html" class="btn-read-more">Lire</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Article 2 -->
+                        <article class="article-card">
+                            <div class="article-image">
+                                <img src="article-2.jpg" alt="Épices santé">
+                                <div class="article-category">Santé</div>
+                            </div>
+                            <div class="article-content">
+                                <span class="article-date"><i class="far fa-calendar"></i> 5 Avril 2024</span>
+                                <h3 class="article-title">Les Vertus Santé des Épices Anciennes</h3>
+                                <p class="article-excerpt">Curcuma, gingembre, cannelle : découvrez leurs bienfaits et
+                                    comment les intégrer à votre alimentation.</p>
+                                <div class="article-meta">
+                                    <span><i class="far fa-clock"></i> 7 min de lecture</span>
+                                    <a href="article-epices.html" class="btn-read-more">Lire</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Article 3 -->
+                        <article class="article-card">
+                            <div class="article-image">
+                                <img src="article-3.jpg" alt="Recette printemps">
+                                <div class="article-category">Recettes</div>
+                            </div>
+                            <div class="article-content">
+                                <span class="article-date"><i class="far fa-calendar"></i> 1 Avril 2024</span>
+                                <h3 class="article-title">Menu Printanier aux Saveurs d'Asie</h3>
+                                <p class="article-excerpt">Recette complète pour un dîner raffiné mariant produits
+                                    locaux et épices asiatiques.</p>
+                                <div class="article-meta">
+                                    <span><i class="far fa-clock"></i> 10 min de lecture</span>
+                                    <a href="article-recette.html" class="btn-read-more">Lire</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Article 4 -->
+                        <article class="article-card">
+                            <div class="article-image">
+                                <img src="article-4.jpg" alt="Huile d'olive">
+                                <div class="article-category">Découverte</div>
+                            </div>
+                            <div class="article-content">
+                                <span class="article-date"><i class="far fa-calendar"></i> 28 Mars 2024</span>
+                                <h3 class="article-title">Le Guide de l'Huile d'Olive Premium</h3>
+                                <p class="article-excerpt">Apprenez à choisir, déguster et cuisiner avec les meilleures
+                                    huiles d'olive du monde.</p>
+                                <div class="article-meta">
+                                    <span><i class="far fa-clock"></i> 8 min de lecture</span>
+                                    <a href="article-huile.html" class="btn-read-more">Lire</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Article 5 -->
+                        <article class="article-card">
+                            <div class="article-image">
+                                <img src="article-5.jpg" alt="Chocolat artisanal">
+                                <div class="article-category">Artisanat</div>
+                            </div>
+                            <div class="article-content">
+                                <span class="article-date"><i class="far fa-calendar"></i> 22 Mars 2024</span>
+                                <h3 class="article-title">Rencontre avec un Maître Chocolatier</h3>
+                                <p class="article-excerpt">Portrait d'un artisan qui transforme les fèves de cacao en
+                                    véritables œuvres d'art gustatives.</p>
+                                <div class="article-meta">
+                                    <span><i class="far fa-clock"></i> 6 min de lecture</span>
+                                    <a href="article-chocolatier.html" class="btn-read-more">Lire</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Article 6 -->
+                        <article class="article-card">
+                            <div class="article-image">
+                                <img src="article-6.jpg" alt="Vins naturels">
+                                <div class="article-category">Découverte</div>
+                            </div>
+                            <div class="article-content">
+                                <span class="article-date"><i class="far fa-calendar"></i> 18 Mars 2024</span>
+                                <h3 class="article-title">Initiation aux Vins Naturels</h3>
+                                <p class="article-excerpt">Comprendre ce mouvement vinicole qui révolutionne notre
+                                    rapport au vin.</p>
+                                <div class="article-meta">
+                                    <span><i class="far fa-clock"></i> 9 min de lecture</span>
+                                    <a href="article-vins.html" class="btn-read-more">Lire</a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Pagination -->
+                    <div class="pagination">
+                        <button class="page-btn disabled">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        <button class="page-btn active">1</button>
+                        <button class="page-btn">2</button>
+                        <button class="page-btn">3</button>
+                        <button class="page-btn">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Sidebar -->
+                <aside class="blog-sidebar">
+                    <!-- Recherche -->
+                    <div class="sidebar-widget">
+                        <h3><i class="fas fa-search"></i> Rechercher</h3>
+                        <div class="search-box">
+                            <input type="text" placeholder="Rechercher un article...">
+                            <button type="button"><i class="fas fa-search"></i></button>
+                        </div>
+                    </div>
+
+                    <!-- Catégories -->
+                    <div class="sidebar-widget">
+                        <h3><i class="fas fa-tags"></i> Catégories</h3>
+                        <ul class="categories-list">
+                            <li><a href="#" class="active">Tous les articles</a></li>
+                            <li><a href="#">Recettes</a></li>
+                            <li><a href="#">Astuces</a></li>
+                            <li><a href="#">Dégustation</a></li>
+                            <li><a href="#">Santé</a></li>
+                            <li><a href="#">Artisanat</a></li>
+                            <li><a href="#">Découverte</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Articles populaires -->
+                    <div class="sidebar-widget">
+                        <h3><i class="fas fa-fire"></i> Articles populaires</h3>
+                        <div class="popular-articles">
+                            <div class="popular-article">
+                                <div class="popular-image">
+                                    <img src="popular-1.jpg" alt="Fromages affinés">
+                                </div>
+                                <div class="popular-content">
+                                    <h4><a href="#">Les Secrets de l'Affinage</a></h4>
+                                    <span class="date">12 Mars 2024</span>
+                                </div>
+                            </div>
+                            <div class="popular-article">
+                                <div class="popular-image">
+                                    <img src="popular-2.jpg" alt="Épices médicinales">
+                                </div>
+                                <div class="popular-content">
+                                    <h4><a href="#">Épices Médecine Traditionnelle</a></h4>
+                                    <span class="date">8 Mars 2024</span>
+                                </div>
+                            </div>
+                            <div class="popular-article">
+                                <div class="popular-image">
+                                    <img src="popular-3.jpg" alt="Apéritif healthy">
+                                </div>
+                                <div class="popular-content">
+                                    <h4><a href="#">Apéritif Sain et Gourmand</a></h4>
+                                    <span class="date">3 Mars 2024</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Newsletter -->
+                    <div class="sidebar-widget newsletter-widget">
+                        <h3><i class="fas fa-envelope"></i> Newsletter</h3>
+                        <p>Recevez nos derniers articles et offres exclusives</p>
+                        <form class="sidebar-newsletter">
+                            <input type="email" placeholder="Votre email">
+                            <button type="submit">S'inscrire</button>
+                        </form>
+                    </div>
+
+                    <!-- Mots-clés -->
+                    <div class="sidebar-widget">
+                        <h3><i class="fas fa-hashtag"></i> Mots-clés</h3>
+                        <div class="tags">
+                            <a href="#">fromage</a>
+                            <a href="#">épices</a>
+                            <a href="#">recette</a>
+                            <a href="#">bio</a>
+                            <a href="#">artisanal</a>
+                            <a href="#">dégustation</a>
+                            <a href="#">santé</a>
+                            <a href="#">qualité</a>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= BANNIERE RECETTE ================= -->
+    <section class="recipe-banner">
+        <div class="container">
+            <div class="banner-content">
+                <div class="banner-text">
+                    <h3><i class="fas fa-utensils"></i> Recette de la semaine</h3>
+                    <p>Tartare de Saumon aux Épices Douces et Huile d'Olive Citronnée</p>
+                    <a href="recette-saumon.html" class="btn-secondary">
+                        <i class="fas fa-book-open"></i> Découvrir la recette
+                    </a>
+                </div>
+                <div class="banner-image">
+                    <img src="recette-banner.jpg" alt="Recette du moment">
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <h3><i class="fas fa-leaf"></i> Saveur Authentique</h3>
+                        <p>Artisans du goût, curateurs de saveurs d'exception depuis 2024.</p>
+                    </div>
+                    <div class="footer-contact">
+                        <p><i class="fas fa-map-marker-alt"></i>https://maps.app.goo.gl/XUPJCLYLCC79PhU2A</p>
+                        <p><i class="fas fa-phone"></i> +228 72 23 90 76</p>
+                        <p><i class="fas fa-envelope"></i> contact@saveurauthentique.com</p>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Boutique</h4>
+                    <ul class="footer-links">
+                        </li>
+                        <li><a href="boutique.html?categorie=epices"><i class="fas fa-chevron-right"></i> Épices</a>
+                        </li>
+                        <li><a href="boutique.html?categorie=huiles"><i class="fas fa-chevron-right"></i> Huiles &
+                                Aromates</a></li>
+                        <li><a href="boutique.html?categorie=chocolats"><i class="fas fa-chevron-right"></i>
+                                Chocolats</a></li>
+                        <li><a href="boutique.html?categorie=fruits"><i class="fas fa-chevron-right"></i> Fruits
+                                Secs</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Informations</h4>
+                    <ul class="footer-links">
+                        <li><a href="#apropos"><i class="fas fa-chevron-right"></i> Notre histoire</a></li>
+                        <li><a href="#livraison"><i class="fas fa-chevron-right"></i> Livraison</a></li>
+                        <li><a href="#commande"><i class="fas fa-chevron-right"></i> Paiement sécurisé</a></li>
+                        <li><a href="#blog"><i class="fas fa-chevron-right"></i> Retours & Échanges</a></li>
+                        <li><a href="#blog"><i class="fas fa-chevron-right"></i> FAQ</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Légal</h4>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Mentions légales</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Conditions générales</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Politique de confidentialité</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Politique cookies</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> CGV</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+
+                <div class="footer-copyright">
+                    <p>© 2026 Saveur Authentique. Tous droits réservés.</p>
+                    <p>Site créé avec passion pour les saveurs authentiques</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+       
+    <script src="main.js"></script>
+    <script src="blog.js"></script>
+</body>
+
+</html>

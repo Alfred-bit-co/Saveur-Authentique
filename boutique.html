@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boutique - Saveur Authentique</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="boutique.css">
+</head>
+<!-- ================= MODAL PANIER ================= -->
+<div class="cart-modal" id="cartModal">
+    <div class="cart-modal-content">
+        <div class="cart-modal-header">
+            <h3><i class="fas fa-shopping-bag"></i> Votre Panier</h3>
+            <button class="cart-close" id="cartClose"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-modal-body" id="cartItems">
+            <!-- Contenu dynamique du panier -->
+        </div>
+        <div class="cart-modal-footer">
+            <div class="cart-total">
+                <span>Total :</span>
+                <span class="total-price">0,00 fcfa</span>
+            </div>
+            <a href="commande.html" class="btn-primary">Valider la commande</a>
+        </div>
+    </div>
+</div>
+
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <!-- Logo -->
+            <div class="logo">
+                <a href="index.html">
+                    <h1><i class="fas fa-leaf"></i> Saveur Authentique</h1>
+                </a>
+            </div>
+
+            <!-- Menu principal -->
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link active"><i class="fas fa-home"></i> Accueil</a></li>
+                <li><a href="boutique.html" class="nav-link"><i class="fas fa-store"></i> Boutique</a></li>
+                <li><a href="#abonnement" class="nav-link"><i class="fas fa-box"></i> Abonnement</a></li>
+                <li><a href="#livraison" class="nav-link"><i class="fas fa-shipping-fast"></i> Livraison</a></li>
+                <li><a href="blog.html" class="nav-link"><i class="fas fa-book"></i> Blog</a></li>
+                <li><a href="#contact" class="nav-link"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+
+            <!-- Actions utilisateur -->
+            <div class="nav-actions">
+                <button class="search-btn" id="searchBtn">
+                    <i class="fas fa-search"></i>
+                </button>
+                <a href="#" class="cart-icon" id="cartIcon">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </a>
+                <!-- MODIFICATION : Bouton Commander vers WhatsApp -->
+                <a href="javascript:void(0)" class="btn-commander" id="whatsappCommander">
+                    <i class="fab fa-whatsapp"></i> Commander
+                </a>
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ================= PRODUITS ================= -->
+    <section class="boutique-products">
+        <div class="container">
+            <div class="products-header">
+                <h2 id="productsCount">24 produits disponibles</h2>
+                <div class="view-options">
+                    <button class="view-btn active" data-view="grid">
+                        <i class="fas fa-th"></i>
+                    </button>
+                    <button class="view-btn" data-view="list">
+                        <i class="fas fa-list"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="products-grid" id="productsGrid">
+                <!-- Produit 1 -->
+                <div class="product-card" data-category="épices" data-price="5000 fcfa">
+                    <div class="product-badge">Nouveau</div>
+                    <div class="product-image">
+                        <img src="Füst az üstben _ Fűszeres füstös paradicsomszósz - 170g.jpg" alt="">
+                    </div>
+                    <div class="product-content">
+                        <span class="product-category">Épices</span>
+                        <h3 class="product-title">Füst Az Üstben - Fűszeres Füstös Paradicsomszósz</h3>
+                        <p class="product-description">Sauce de paradicsom fumée, parfumée avec des épices rouges et des herbes aromatiques.
+                            Provence.</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(24 avis)</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="price">5 000 fcfa</span>
+                                <span class="unit">/ 200g</span>
+                            </div>
+                            <button class="btn-add-cart" data-id="1">
+                                <i class="fas fa-shopping-cart"></i> Ajouter
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produit 2 -->
+                <div class="product-card" data-category="epices" data-price="12.50">
+                    <div class="product-badge">Best-seller</div>
+                    <div class="product-image">
+                        <img src="Grow It Green Ghana Powdered Spices.jpg" alt="Safran de qualité">
+                    </div>
+                    <div class="product-content">
+                        <span class="product-category">Épices</span>
+                        <h3 class="product-title">Safran Filaments Extra</h3>
+                        <p class="product-description">Safran premium en filaments, récolté à la main dans le Quercy.
+                        </p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(42 avis)</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="price">6 500 fcfa</span>
+                                <span class="unit">/ 250g</span>
+                            </div>
+                            <button class="btn-add-cart" data-id="2">
+                                <i class="fas fa-shopping-cart"></i> Ajouter
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produit 3 -->
+                <div class="product-card" data-category="huiles" data-price="10 000 fcfa">
+                    <div class="product-badge">Bio</div>
+                    <div class="product-image">
+                        <img src="oil2.jpg" alt="Huile d'olive premium">
+                        <button class="quick-view" data-id="3">
+                            <i class="fas fa-eye"></i> Vue rapide
+                        </button>
+                    </div>
+                    <div class="product-content">
+                        <span class="product-category">Huiles & Aromates</span>
+                        <h3 class="product-title">Huile d'Olive Vierge Extra</h3>
+                        <p class="product-description">Première pression à froid, arômes d'artichaut et d'amande verte.
+                        </p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(31 avis)</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="price">10 000 fcfa</span>
+                                <span class="unit">/ 75cl</span>
+                            </div>
+                            <button class="btn-add-cart" data-id="3">
+                                <i class="fas fa-shopping-cart"></i> Ajouter
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <p>plus de produits dans le futur</p>
+
+            <!-- Pagination -->
+            <div class="pagination">
+                <button class="page-btn disabled">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="page-btn active">1</button>
+                <button class="page-btn">2</button>
+                <button class="page-btn">3</button>
+                <button class="page-btn">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= BANNIERE PROMOTION ================= -->
+    <section class="promo-banner">
+        <div class="container">
+            <div class="promo-content">
+                <div class="promo-text">
+                    <h3><i class="fas fa-gift"></i> Première commande ?</h3>
+                    <p>Profitez de <strong>10% de réduction</strong> avec le code : <code>BIENVENUE10</code></p>
+                </div>
+                <!-- MODIFICATION : Bouton Commander vers WhatsApp -->
+                <a href="javascript:void(0)" class="btn-secondary" id="whatsappPromo">
+                    <i class="fab fa-whatsapp"></i> Commander sur WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= MODAL VUE RAPIDE ================= -->
+    <div class="quickview-modal" id="quickviewModal">
+        <div class="quickview-content">
+            <button class="quickview-close" id="quickviewClose">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="quickview-body" id="quickviewBody">
+                <!-- Contenu dynamique -->
+            </div> 
+        </div>
+    </div>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <h3><i class="fas fa-leaf"></i> Saveur Authentique</h3>
+                        <p>Artisans du goût, curateurs de saveurs d'exception depuis 2024.</p>
+                    </div>
+                    <div class="footer-contact">
+                        <p><i class="fas fa-map-marker-alt"></i>https://maps.app.goo.gl/XUPJCLYLCC79PhU2A</p>
+                        <p><i class="fas fa-phone"></i> +228 72 23 90 76</p>
+                        <p><i class="fas fa-envelope"></i> contact@saveurauthentique.com</p>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Boutique</h4>
+                    <ul class="footer-links">
+                        </li>
+                        <li><a href="boutique.html?categorie=epices"><i class="fas fa-chevron-right"></i> Épices</a>
+                        </li>
+                        <li><a href="boutique.html?categorie=huiles"><i class="fas fa-chevron-right"></i> Huiles &
+                                Aromates</a></li>
+                        <li><a href="boutique.html?categorie=chocolats"><i class="fas fa-chevron-right"></i>
+                                Chocolats</a></li>
+                        <li><a href="boutique.html?categorie=fruits"><i class="fas fa-chevron-right"></i> Fruits
+                                Secs</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Informations</h4>
+                    <ul class="footer-links">
+                        <li><a href="#apropos"><i class="fas fa-chevron-right"></i> Notre histoire</a></li>
+                        <li><a href="#livraison"><i class="fas fa-chevron-right"></i> Livraison</a></li>
+                        <li><a href="#commande"><i class="fas fa-chevron-right"></i> Paiement sécurisé</a></li>
+                        <li><a href="#blog"><i class="fas fa-chevron-right"></i> Retours & Échanges</a></li>
+                        <li><a href="#blog"><i class="fas fa-chevron-right"></i> FAQ</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Légal</h4>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Mentions légales</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Conditions générales</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Politique de confidentialité</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Politique cookies</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> CGV</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+
+                <div class="footer-copyright">
+                    <p>© 2026 Saveur Authentique. Tous droits réservés.</p>
+                    <p>Site créé avec passion pour les saveurs authentiques</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ================= MODAL PANIER ================= -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-modal-content">
+            <div class="cart-modal-header">
+                <h3><i class="fas fa-shopping-bag"></i> Votre Panier</h3>
+                <button class="cart-close" id="cartClose"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="cart-modal-body" id="cartItems">
+                <!-- Contenu dynamique du panier -->
+            </div>
+            <div class="cart-modal-footer">
+                <div class="cart-total">
+                    <span>Total :</span>
+                    <span class="total-price">0,00 fcfa</span>
+                </div>
+                <a href="commande.html" class="btn-primary">Valider la commande</a>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="main.js"></script>
+    <script src="boutique.js"></script>
+    <script>
+        // Initialiser les boutons WhatsApp spécifiques
+        document.addEventListener('DOMContentLoaded', function () {
+            const whatsappCommander = document.getElementById('whatsappCommander');
+            const whatsappPromo = document.getElementById('whatsappPromo');
+            const whatsappFooter = document.getElementById('whatsappFooter');
+
+            if (whatsappCommander) {
+                whatsappCommander.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    sendWhatsAppMessage();
+                });
+            }
+
+            if (whatsappPromo) {
+                whatsappPromo.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    sendWhatsAppMessage();
+                });
+            }
+
+            if (whatsappFooter) {
+                whatsappFooter.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    sendWhatsAppMessage();
+                });
+            }
+        });
+    </script>
+</body>
+
+</html>

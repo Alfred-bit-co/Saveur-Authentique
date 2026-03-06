@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Livraison</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <!-- Bandeau promotionnel -->
+        <div class="promo-banner">
+            <div class="container">
+                <p><i class="fas fa-truck"></i> Livraison gratuite dès 50€ • <i class="fas fa-star"></i> Produits
+                    artisanaux • <i class="fas fa-shield-alt"></i> Paiement sécurisé</p>
+            </div>
+        </div>
+
+        <!-- Navigation principale -->
+        <nav class="navbar">
+            <div class="container nav-container">
+                <!-- Logo -->
+                <div class="logo">
+                    <a href="index.html">
+                        <h1><i class="fas fa-leaf"></i> Saveur Authentique</h1>
+                    </a>
+                </div>
+
+                <!-- Menu principal -->
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link active"><i class="fas fa-home"></i> Accueil</a></li>
+                    <li><a href="boutique.html" class="nav-link"><i class="fas fa-store"></i> Boutique</a></li>
+                    <li><a href="#abonnement" class="nav-link"><i class="fas fa-box"></i> Abonnement</a></li>
+                    <li><a href="#livraison" class="nav-link"><i class="fas fa-shipping-fast"></i> Livraison</a></li>
+                    <li><a href="blog.html" class="nav-link"><i class="fas fa-book"></i> Blog</a></li>
+                    <li><a href="#contact" class="nav-link"><i class="fas fa-envelope"></i> Contact</a></li>
+                </ul>
+
+                <!-- Actions utilisateur -->
+                <div class="nav-actions">
+                    <button class="search-btn" id="searchBtn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <a href="#" class="cart-icon" id="cartIcon">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                    <a href="commande.html" class="btn-commander">
+                        <i class="fas fa-shopping-cart"></i> Commander
+                    </a>
+                    <button class="menu-toggle" id="menuToggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Overlay de recherche -->
+        <div class="search-overlay" id="searchOverlay">
+            <div class="container">
+                <form class="search-form">
+                    <input type="text" placeholder="Rechercher un produit, une recette..." class="search-input">
+                    <button type="submit" class="search-submit"><i class="fas fa-search"></i></button>
+                    <button type="button" class="search-close" id="searchClose"><i class="fas fa-times"></i></button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Menu mobile -->
+        <div class="mobile-menu" id="mobileMenu">
+            <div class="mobile-menu-header">
+                <h3><i class="fas fa-leaf"></i> Saveur Authentique</h3>
+                <button class="mobile-close" id="mobileClose"><i class="fas fa-times"></i></button>
+            </div>
+            <ul class="mobile-nav">
+                <li><a href="index.html" class="active"><i class="fas fa-home"></i> Accueil</a></li>
+                <li><a href="boutique.html"><i class="fas fa-store"></i> Boutique</a></li>
+                <li><a href="#abonnement"><i class="fas fa-box"></i> Abonnement</a></li>
+                <li><a href="#livraison"><i class="fas fa-shipping-fast"></i> Livraison</a></li>
+                <li><a href="#blog.html"><i class="fas fa-book"></i> Blog</a></li>
+                <li><a href="#contact"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+            <div class="mobile-footer">
+                <p><i class="fas fa-phone"></i> +228 90 18 05 08</p>
+                <p><i class="fas fa-clock"></i> Lun-Sam: 9h-19h</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+        <div class="hero-slider">
+            <!-- Slide 1 -->
+            <div class="hero-slide active">
+                <div class="hero-image">
+                    <img src="images/hero-3.jpeg" alt="épices 1">
+                </div>
+                <div class="hero-content">
+                    <div class="container">
+                        <h2 class="hero-title">L'AUTHENTIQUE<br>DANS CHAQUE SAVEUR</h2>
+                        <p class="hero-subtitle">Découvrez des produits artisanaux d'exception, sélectionnés avec
+                            passion pour transformer vos repas en expériences mémorables</p>
+                        <a href="boutique.html" class="btn-hero">
+                            </i> Découvrir nos produits
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="hero-slide">
+                <div class="hero-image">
+                    <img src="hero-2.jpg" alt="Épices rares et huiles premium">
+                </div>
+                <div class="hero-content">
+                    <div class="container">
+                        <h2 class="hero-title">L'ARTISANAT<br>DU GOÛT PUR</h2>
+                        <p class="hero-subtitle">Des producteurs passionnés aux saveurs préservées, chaque produit
+                            raconte une histoire</p>
+                        <a href="#apropos" class="btn-hero">
+                            </i> Notre histoire
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contrôles slider -->
+        <button class="hero-prev" id="heroPrev"><i class="fas fa-chevron-left"></i></button>
+        <button class="hero-next" id="heroNext"><i class="fas fa-chevron-right"></i></button>
+
+        <!-- Indicateurs -->
+        <div class="hero-indicators">
+            <span class="indicator active" data-slide="0"></span>
+            <span class="indicator" data-slide="1"></span>
+        </div>
+    </section>
+
+    <section class="livraison" id="livraison">
+
+    </section>
+</body>
+</html>

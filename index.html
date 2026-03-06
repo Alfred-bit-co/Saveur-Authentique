@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saveur Authentique - Épicerie Fine d'Exception</title>
+    <meta name="description"
+        content="Épicerie fine premium : produits authentiques, artisanaux et de grande qualité. Découvrez nos fromages, épices rares, huiles premium et douceurs sélectionnées.">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+</head>
+
+<body>
+    <!-- ================= EN-TÊTE ================= -->
+    <header class="header">
+        <!-- Bandeau promotionnel -->
+        <div class="promo-banner">
+            <div class="container">
+                <p><i class="fas fa-truck"></i> Livraison gratuite dès 50€ • <i class="fas fa-star"></i> Produits
+                    artisanaux • <i class="fas fa-shield-alt"></i> Paiement sécurisé</p>
+            </div>
+        </div>
+
+        <!-- Navigation principale -->
+        <nav class="navbar">
+            <div class="container nav-container">
+                <!-- Logo -->
+                <div class="logo">
+                    <a href="index.html">
+                        <h1><i class="fas fa-leaf"></i> Saveur Authentique</h1>
+                    </a>
+                </div>
+
+                <!-- Menu principal -->
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link active"><i class="fas fa-home"></i> Accueil</a></li>
+                    <li><a href="boutique.html" class="nav-link"><i class="fas fa-store"></i> Boutique</a></li>
+                    <li><a href="#abonnement" class="nav-link"><i class="fas fa-box"></i> Abonnement</a></li>
+                    <li><a href="livraison.html" class="nav-link"><i class="fas fa-shipping-fast"></i> Livraison</a></li>
+                    <li><a href="blog.html" class="nav-link"><i class="fas fa-book"></i> Blog</a></li>
+                    <li><a href="#contact" class="nav-link"><i class="fas fa-envelope"></i> Contact</a></li>
+                </ul>
+
+                <!-- Actions utilisateur -->
+                <div class="nav-actions">
+                    <button class="search-btn" id="searchBtn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <a href="#" class="cart-icon" id="cartIcon">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                    <a href="commande.html" class="btn-commander">
+                        <i class="fas fa-shopping-cart"></i> Commander
+                    </a>
+                    <button class="menu-toggle" id="menuToggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Overlay de recherche -->
+        <div class="search-overlay" id="searchOverlay">
+            <div class="container">
+                <form class="search-form">
+                    <input type="text" placeholder="Rechercher un produit, une recette..." class="search-input">
+                    <button type="submit" class="search-submit"><i class="fas fa-search"></i></button>
+                    <button type="button" class="search-close" id="searchClose"><i class="fas fa-times"></i></button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Menu mobile -->
+        <div class="mobile-menu" id="mobileMenu">
+            <div class="mobile-menu-header">
+                <h3><i class="fas fa-leaf"></i> Saveur Authentique</h3>
+                <button class="mobile-close" id="mobileClose"><i class="fas fa-times"></i></button>
+            </div>
+            <ul class="mobile-nav">
+                <li><a href="index.html" class="active">Accueil</a></li>
+                <li><a href="boutique.html">Boutique</a></li>
+                <li><a href="#abonnement">Abonnement</a></li>
+                <li><a href="#livraison">Livraison</a></li>
+                <li><a href="#blog.html"> Blog</a></li>
+                <li><a href="#contact"> Contact</a></li>
+            </ul>
+            <div class="mobile-footer">
+                <p><i class="fas fa-phone"></i> +228 90 18 05 08</p>
+                <p><i class="fas fa-clock"></i> Lun-Sam: 9h-19h</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+        <div class="hero-slider">
+            <!-- Slide 1 -->
+            <div class="hero-slide active">
+                <div class="hero-image">
+                    <img src="hero-3.jpeg" alt="épices 1">
+                </div>
+                <div class="hero-content">
+                    <div class="container">
+                        <h2 class="hero-title">L'AUTHENTIQUE<br>DANS CHAQUE SAVEUR</h2>
+                        <p class="hero-subtitle">Découvrez des produits artisanaux d'exception, sélectionnés avec
+                            passion pour transformer vos repas en expériences mémorables</p>
+                        <a href="boutique.html" class="btn-hero">
+                            </i> Découvrir nos produits
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="hero-slide">
+                <div class="hero-image">
+                    <img src="hero-2.jpg" alt="Épices rares et huiles premium">
+                </div>
+                <div class="hero-content">
+                    <div class="container">
+                        <h2 class="hero-title">L'ARTISANAT<br>DU GOÛT PUR</h2>
+                        <p class="hero-subtitle">Des producteurs passionnés aux saveurs préservées, chaque produit
+                            raconte une histoire</p>
+                        <a href="#apropos" class="btn-hero">
+                            </i> Notre histoire
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contrôles slider -->
+        <button class="hero-prev" id="heroPrev"><i class="fas fa-chevron-left"></i></button>
+        <button class="hero-next" id="heroNext"><i class="fas fa-chevron-right"></i></button>
+
+        <!-- Indicateurs -->
+        <div class="hero-indicators">
+            <span class="indicator active" data-slide="0"></span>
+            <span class="indicator" data-slide="1"></span>
+        </div>
+    </section>
+
+    <!-- ================= À PROPOS ================= -->
+    <section id="apropos" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <span class="section-badge"><i class="fas fa-heart"></i> Notre Histoire</span>
+                    <h2 class="section-title">Saveur Authentique,<br>Une Passion Partagée</h2>
+
+                    <p>Fondée en 2026 par une équipe de passionnés, <strong>Saveur Authentique</strong> est née d'une
+                        conviction simple : les meilleurs produits sont ceux qui racontent une histoire, qui préservent
+                        leur authenticité et qui respectent ceux qui les créent.</p>
+
+                    <p>Notre mission : dénicher pour vous des trésors gustatifs méconnus, travaillés par des artisans
+                        talentueux, dans le respect des traditions et de l'environnement.</p>
+
+                    <div class="about-values">
+                        <div class="value">
+                            <i class="fas fa-seedling"></i>
+                            <h4>Authenticité</h4>
+                            <p>Produits bruts, sans artifice</p>
+                        </div>
+                        <div class="value">
+                            <i class="fas fa-hands"></i>
+                            <h4>Artisanat</h4>
+                            <p>Savoir-faire traditionnel</p>
+                        </div>
+                        <div class="value">
+                            <i class="fas fa-leaf"></i>
+                            <h4>Qualité</h4>
+                            <p>Sélection rigoureuse</p>
+                        </div>
+                        <div class="value">
+                            <i class="fas fa-globe"></i>
+                            <h4>Éthique</h4>
+                            <p>Commerce responsable</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-image">
+                    <div class="image-frame">
+                        <img src="fondateur.jpg" alt="L'équipe Saveur Authentique">
+                        <div class="image-badge">
+                            <span>NEGUEY Afi Bel-or</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= PRODUITS EN VEDETTE ================= -->
+    <section class="featured-products">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge"><i class="fas fa-star"></i> Nos Univers</span>
+                <h2 class="section-title">Explorer Nos Collections</h2>
+                <p class="section-subtitle">Des catégories soigneusement curatées pour répondre à toutes vos envies</p>
+            </div>
+
+            <div class="categories-grid">
+                <!-- Fromages -->
+                <a href="boutique.html?categorie=fromages" class="category-card">
+                    <div class="category-image">
+                        <img src="epices.png" alt="épices rares">
+                        <div class="category-overlay">
+                            <span>Découvrir</span>
+                        </div>
+                    </div>
+                    <div class="category-content">
+                        <h3><i class="fas fa-cheese"></i> piments de rang S</h3>
+                        <p>épices fait preventDefant de nos plus belles plantations.</p>
+                    </div>
+                </a>
+
+                <!-- Épices -->
+                <a href="boutique.html?categorie=epices" class="category-card">
+                    <div class="category-image">
+                        <img src="hero-epices_9SJobPr7.mp4" alt="Épices rares">
+                        <div class="category-overlay">
+                            <span>Découvrir</span>
+                        </div>
+                    </div>
+                    <div class="category-content">
+                        <h3><i class="fas fa-mortar-pestle"></i> Épices Rares</h3>
+                        <p>Voyagez avec nos épices d'exception, soigneusement sélectionnées aux quatre coins du monde.
+                        </p>
+                    </div>
+                </a>
+
+                <!-- Huiles -->
+                <a href="boutique.html?categorie=huiles" class="category-card">
+                    <div class="category-image">
+                        <img src="Chili Symphony_ A Burst of Flavor and Fire.jpg" alt="Huiles premium">
+                        <div class="category-overlay">
+                            <span>Découvrir</span>
+                        </div>
+                    </div>
+                    <div class="category-content">
+                        <h3><i class="fas fa-oil-can"></i> Huiles & Aromates</h3>
+                        <p>Premières pressions à froid, huiles d'olive extra vierge et vinaigres vieillis en fût.</p>
+                    </div>
+                </a>
+
+                <!-- Chocolats -->
+                <a href="boutique.html?categorie=chocolats" class="category-card">
+                    <div class="category-image">
+                        <img src="Füst az üstben _ Fűszeres füstös paradicsomszósz - 170g.jpg"
+                            alt="Chocolats artisanaux">
+                        <div class="category-overlay">
+                            <span>Découvrir</span>
+                        </div>
+                    </div>
+                    <div class="category-content">
+                        <h3><i class="fas fa-candy-cane"></i> Chocolats & Douceurs</h3>
+                        <p>Chocolats bean-to-bar, confiseries artisanales et douceurs pour les palais raffinés.</p>
+                    </div>
+                </a>
+
+                <!-- Fruits secs -->
+                <a href="boutique.html?categorie=fruits" class="category-card">
+                    <div class="category-image">
+                        <img src="Grow It Green Ghana Powdered Spices.jpg" alt="Fruits secs bio">
+                        <div class="category-overlay">
+                            <span>Découvrir</span>
+                        </div>
+                    </div>
+                    <div class="category-content">
+                        <h3><i class="fas fa-apple-alt"></i> Fruits Secs & Noix</h3>
+                        <p>Produits biologiques, séchés naturellement pour préserver tous leurs bienfaits.</p>
+                    </div>
+                </a>
+
+                <!-- Boissons -->
+                <a href="boutique.html?categorie=boissons" class="category-card">
+                    <div class="category-image">
+                        <img src="All Products.jpg" alt="Boissons artisanales">
+                        <div class="category-overlay">
+                            <span>Découvrir</span>
+                        </div>
+                    </div>
+                    <div class="category-content">
+                        <h3><i class="fas fa-wine-glass-alt"></i> Boissons Artisanales</h3>
+                        <p>Vins nature, jus pressés à froid, infusions rares et eaux de source exceptionnelles.</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="section-action">
+                <a href="boutique.html" class="btn-primary">
+                    <i class="fas fa-store"></i> Visiter toute la boutique
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= STAR DE LA SEMAINE ================= -->
+    <section id="star" class="star-product">
+        <div class="container">
+            <div class="star-header">
+                <span class="section-badge"><i class="fas fa-crown"></i> Star de la Semaine</span>
+                <h2 class="section-title">Notre Coup de Cœur</h2>
+            </div>
+
+            <div class="star-content">
+                <div class="star-image">
+                    <div class="star-badge">
+                        <i class="fas fa-crown"></i> Produit Élu
+                    </div>
+                    <img src="Chilito Botanero Gran Mitla.jpg" alt="Miel rare de lavande">
+                </div>
+
+                <div class="star-info">
+                    <h3>épices qui donne de la vawulence</h3>
+                    <p class="star-origin"><i class="fas fa-map-marker-alt"></i> Provence, TOGO - Récolte limitée</p>
+
+                    <div class="star-description">
+                        <p>Un miel d'exception récolté dans les champs de lavande de Haute-Provence. Cristallisé
+                            naturellement, il offre des notes florales subtiles avec une légère amertume qui rappelle le
+                            thym sauvage.</p>
+
+                        <div class="star-details">
+                            <div class="detail">
+                                <i class="fas fa-calendar"></i>
+                                <div>
+                                    <strong>Récolte</strong>
+                                    <span>Juillet 2023</span>
+                                </div>
+                            </div>
+                            <div class="detail">
+                                <i class="fas fa-weight"></i>
+                                <div>
+                                    <strong>Conditionnement</strong>
+                                    <span>Pot en verre 250g</span>
+                                </div>
+                            </div>
+                            <div class="detail">
+                                <i class="fas fa-award"></i>
+                                <div>
+                                    <strong>Certification</strong>
+                                    <span>Agriculture biologique</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="star-usage">
+                            <h4><i class="fas fa-lightbulb"></i> Idée de dégustation</h4>
+                            <p>Sur du bon riz gras ; et tous autres met fait maison .</p>
+                        </div>
+
+                        <div class="star-footer">
+                            <div class="star-price">
+                                <span class="price">24,90 fcfa</span>
+                                <span class="old-price">29,90 fcfa</span>
+                                <span class="discount">-17%</span>
+                            </div>
+                            <a href="commande.html" class="btn-primary">
+                                <i class="fas fa-shopping-cart"></i> Commander maintenant
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= STATISTIQUES ================= -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-box-open"></i>
+                    </div>
+                    <div class="stat-content">
+                        <span class="stat-number">250+</span>
+                        <span class="stat-label">Produits de qualité</span>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-content">
+                        <span class="stat-number">5+</span>
+                        <span class="stat-label">Producteurs partenaires</span>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <div class="stat-content">
+                        <span class="stat-number">24-48h</span>
+                        <span class="stat-label">Livraison express</span>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <div class="stat-content">
+                        <span class="stat-number">94%</span>
+                        <span class="stat-label">Clients satisfaits</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= AVIS CLIENTS ================= -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge"><i class="fas fa-comment"></i> Témoignages</span>
+                <h2 class="section-title">Ils Nous Font Confiance</h2>
+                <p class="section-subtitle">Découvrez ce que disent nos clients passionnés</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <span class="date">15 Mars 2024</span>
+                    </div>
+                    <p class="testimonial-text">"Vraiment vos épices la c'est de la bombe. j'aime"</p>
+                    <div class="testimonial-author">
+                        <strong>KLOUVI D.Void</strong>
+                        <span>sangera-Togo</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <span class="date">22 Mars 2024</span>
+                    </div>
+                    <p class="testimonial-text">"votre est d'une qualité exceptionnelle. Sans parler de vos épices!
+                        c'est une turie "</p>
+                    <div class="testimonial-author">
+                        <strong>Axel like AKAKPO</strong>
+                        <span>niamtougou-Togo</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <span class="date">5 Avril 2024</span>
+                    </div>
+                    <p class="testimonial-text">"Je vous remercie pour vos épices, que du bonheur ! mon mari mange a la
+                        maison maintenant🤣"</p>
+                    <div class="testimonial-author">
+                        <strong>Light MORISSE</strong>
+                        <span>Kara Togo</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= ABONNEMENT ================= -->
+    <section id="abonnement" class="subscription">
+        <div class="container">
+            <div class="subscription-content">
+                <div class="subscription-text">
+                    <span class="section-badge"><i class="fas fa-gift"></i> Club Privilège</span>
+                    <h2 class="section-title">L'Abonnement Saveur Authentique</h2>
+                    <p>Recevez chaque mois une box exclusive de produits d'exception, sélectionnés spécialement pour
+                        vous par nos experts.</p>
+
+                    <ul class="subscription-benefits">
+                        <li><i class="fas fa-check"></i> <strong>4 à 6 produits premium</strong> chaque mois</li>
+                        <li><i class="fas fa-check"></i> <strong>Fiches recettes</strong> créées par nos chefs</li>
+                        <li><i class="fas fa-check"></i> <strong>Accès anticipé</strong> aux nouveautés</li>
+                        <li><i class="fas fa-check"></i> <strong>Livraison offerte</strong> chaque mois</li>
+                        <li><i class="fas fa-check"></i> <strong>Cadeau surprise</strong> dans chaque box</li>
+                    </ul>
+
+                    <div class="subscription-pricing">
+                        <div class="price">
+                            <span class="amount">30.000 fcfa</span>
+                            <span class="period">/ mois</span>
+                        </div>
+                        <span class="savings">Économisez 20% vs l'achat à l'unité</span>
+                    </div>
+
+                    <a href="commande.html?type=abonnement" class="btn-primary">
+                        <i class="fas fa-gift"></i> Découvrir l'abonnement
+                    </a>
+                </div>
+
+                <div class="subscription-image">
+                    <img src="subscription-box.jpg" alt="Box d'abonnement Saveur Authentique">
+                    <div class="image-label">
+                        <span>Box du mois : Découverte Italienne</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= LIVRAISON ================= -->
+    <section id="livraison" class="delivery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge"><i class="fas fa-shipping-fast"></i> Notre Engagement</span>
+                <h2 class="section-title">Livraison Premium</h2>
+                <p class="section-subtitle">Nous prenons soin de vos produits jusqu'à votre porte</p>
+            </div>
+
+            <div class="delivery-grid">
+                <div class="delivery-card">
+                    <div class="delivery-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Express 24-48h</h3>
+                    <p>Livraison rapide dans toute la France métropolitaine. Suivi en temps réel de votre commande.</p>
+                </div>
+
+                <div class="delivery-card">
+                    <div class="delivery-icon">
+                        <i class="fas fa-snowflake"></i>
+                    </div>
+                    <h3>Conditionnement Adapté</h3>
+                    <p>Emballages isothermes pour préserver la fraîcheur et la qualité de vos produits sensibles.</p>
+                </div>
+
+                <div class="delivery-card">
+                    <div class="delivery-icon">
+                        <i class="fas fa-euro-sign"></i>
+                    </div>
+                    <h3>Offerte dès 10.000 fcfa</h3>
+                    <p>Livraison standard offerte à partir de 10.000 fcfa d'achat. Frais réduits pour les commandes
+                        inférieures.
+                    </p>
+                </div>
+
+                <div class="delivery-card">
+                    <div class="delivery-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h3>Choix du créneau</h3>
+                    <p>Sélectionnez votre créneau de livraison préféré lors de votre commande en ligne.</p>
+                </div>
+            </div>
+
+            <div class="delivery-info">
+                <p><i class="fas fa-info-circle"></i> Pour les produits oléagineux, nous livrons du mardi au
+                    vendredi pour garantir une parfaite fraîcheur.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= NEWSLETTER ================= -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-text">
+                    <h3><i class="fas fa-envelope"></i> Le Cercle des Connaisseurs</h3>
+                    <p>Inscrivez-vous à notre newsletter pour recevoir en exclusivité nos nouveautés, des recettes et
+                        des offres privilégiées.</p>
+                </div>
+
+                <form class="newsletter-form" id="newsletterForm">
+                    <div class="form-group">
+                        <input type="email" placeholder="Votre adresse email" required>
+                        <button type="submit" class="btn-primary">
+                            <i class="fas fa-paper-plane"></i> S'inscrire
+                        </button>
+                    </div>
+                    <div class="form-check">
+                        <input type="checkbox" id="newsletterConsent" required>
+                        <label for="newsletterConsent">J'accepte de recevoir les offres de Saveur Authentique</label>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <h3><i class="fas fa-leaf"></i> Saveur Authentique</h3>
+                        <p>Artisans du goût, curateurs de saveurs d'exception depuis 2024.</p>
+                    </div>
+                    <div class="footer-contact">
+                        <p><i class="fas fa-map-marker-alt"></i>https://maps.app.goo.gl/XUPJCLYLCC79PhU2A</p>
+                        <p><i class="fas fa-phone"></i> +228 72 23 90 76</p>
+                        <p><i class="fas fa-envelope"></i> contact@saveurauthentique.com</p>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Boutique</h4>
+                    <ul class="footer-links">
+                        <li><a href="boutique.html?categorie=fromages"><i class="fas fa-chevron-right"></i> Fromages</a>
+                        </li>
+                        <li><a href="boutique.html?categorie=epices"><i class="fas fa-chevron-right"></i> Épices</a>
+                        </li>
+                        <li><a href="boutique.html?categorie=huiles"><i class="fas fa-chevron-right"></i> Huiles &
+                                Aromates</a></li>
+                        <li><a href="boutique.html?categorie=chocolats"><i class="fas fa-chevron-right"></i>
+                                Chocolats</a></li>
+                        <li><a href="boutique.html?categorie=fruits"><i class="fas fa-chevron-right"></i> Fruits
+                                Secs</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Informations</h4>
+                    <ul class="footer-links">
+                        <li><a href="#apropos"><i class="fas fa-chevron-right"></i> Notre histoire</a></li>
+                        <li><a href="#livraison"><i class="fas fa-chevron-right"></i> Livraison</a></li>
+                        <li><a href="#commande"><i class="fas fa-chevron-right"></i> Paiement sécurisé</a></li>
+                        <li><a href="#blog"><i class="fas fa-chevron-right"></i> Retours & Échanges</a></li>
+                        <li><a href="#blog"><i class="fas fa-chevron-right"></i> FAQ</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Légal</h4>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Mentions légales</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Conditions générales</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Politique de confidentialité</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Politique cookies</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> CGV</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+
+                <div class="footer-copyright">
+                    <p>© 2026 Saveur Authentique. Tous droits réservés.</p>
+                    <p>Site créé avec passion pour les saveurs authentiques</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ================= MODAL PANIER ================= -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-modal-content">
+            <div class="cart-modal-header">
+                <h3><i class="fas fa-shopping-bag"></i> Votre Panier</h3>
+                <button class="cart-close" id="cartClose"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="cart-modal-body" id="cartItems">
+                <!-- Contenu dynamique du panier -->
+            </div>
+            <div class="cart-modal-footer">
+                <div class="cart-total">
+                    <span>Total :</span>
+                    <span class="total-price">0,00 €</span>
+                </div>
+                <a href="commande.html" class="btn-primary">Valider la commande</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= SCRIPT ================= -->
+    <script src="main.js"></script>
+</body>
+
+</html>
